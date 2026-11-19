@@ -136,10 +136,16 @@ cd backend
 cd frontend
 npm test
 
+
+
+
 # Frontend Linting (ESLint, Warnungen brechen den Lauf nicht ab)
 cd frontend
 npm run lint
 ```
+
+
+
 
 ## Build
 
