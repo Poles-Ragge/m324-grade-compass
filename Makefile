@@ -1,4 +1,4 @@
-SONAR_HOST_URL ?= http://localhost:9000
+SONAR_HOST_URL ?= http://sonarqube:9000
 SONAR_NETWORK ?= sonar-net
 SONAR_TOKEN ?=
 
