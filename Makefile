@@ -50,3 +50,8 @@ docker-clean:
 	-docker rm -f notenkompass-backend notenkompass-backend-2
 	docker compose -f backend/compose.yaml down
 	-docker rmi grade-compass-backend:latest grade-compass-backend:2.0
+
+
+
+docker-frontend:
+	docker build -t frontend ./frontend
