@@ -4,7 +4,17 @@ SONAR_HOST_URL ?= http://localhost:9000
 SONAR_NETWORK ?= sonar-net
 SONAR_TOKEN ?=
 
+
+.PHONY: docker
+
+docker:
+	docker build -t grade-compass-backend:latest backend
+
+
+
+
 .PHONY: coverage linting
+
 
 coverage:
 	mvn -f backend/pom.xml test
@@ -18,3 +28,4 @@ linting: coverage
 		-v "$(PWD):/usr/src" \
 		-u "$$(id -u):$$(id -g)" \
 		sonarsource/sonar-scanner-cli
+
