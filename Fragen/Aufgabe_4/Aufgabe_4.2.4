@@ -1,0 +1,20 @@
+Aufgabe (von Khalil gemacht):
+Ändere eine Java-Datei (z. B. einen Kommentar)
+und erstelle das Image erneut.
+Welche Schritte werden aus dem Zwischenspeicher
+verwendet (Using cache bzw. CACHED)?
+Ergänze danach im pom.xml eine Abhängigkeit
+(z. B. spring-boot-starter-actuator) und
+erstelle das Image erneut.
+
+Frage:
+
+Was ändert sich?
+Vergleiche die Dauer der Builds.
+
+Antwort:
+
+Auf dem ersten Blick braucht der Build doppelt so viel Zeit 
+in Anspruch nachdem ein Kommentar hinzugefügt wurde.
+Eintig anders ist noch die "Transfering-context grösse"
+Die war vorher 5.76kb gross, jetzt ist sie 5.77kb
