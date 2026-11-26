@@ -29,3 +29,12 @@ linting: coverage
 		-u "$$(id -u):$$(id -g)" \
 		sonarsource/sonar-scanner-cli
 
+
+
+.PHONY: test clean
+
+test:
+	mvn --file backend/pom.xml test
+
+clean:
+	mvn --file backend/pom.xml clean
