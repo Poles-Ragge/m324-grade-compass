@@ -1,0 +1,17 @@
+Fragen:
+Weshalb haben die meisten Abhängigkeiten
+im pom.xml keine Version?
+Wo ist sie festgelegt?
+
+Antwort:
+Es wurde vorher bei:
+	<parent>
+		<groupId>org.springframework.boot</groupId>
+		<artifactId>spring-boot-starter-parent</artifactId>
+		<version>4.1.2</version>
+		<relativePath/> <!-- lookup parent from repository -->
+	</parent>
+festgelegt dass die Version 4.1.2 sein soll.
+
+Deswegen sind auch die einzelnen angaben nicht nötig.
+(Ayo nur ne vermutung)
