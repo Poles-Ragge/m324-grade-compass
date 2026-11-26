@@ -2,6 +2,8 @@ package ch.bbzw.m324.grade_compass.grade;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
@@ -61,4 +63,28 @@ class GradeServiceTest {
 
         assertThat(service.findAll()).isEmpty();
     }
+
+    @ParameterizedTest
+    @ValueSource(doubles = {1.0, 6.0})
+
+    void validGrades(double value) {
+
+    }
+
+    @ParameterizedTest
+    @ValueSource(doubles = {0.99, 6.01})
+
+    void invalidGrades(double value) {
+
+    }
+/*
+    @ParameterizedTest 
+    @ValueSource (doubles = {2.7499, 5,249}){
+        Double.valueOf(Math.round(doubles * 100) / 100.0)
+        
+    }
+*/
+
+
+    
 }
