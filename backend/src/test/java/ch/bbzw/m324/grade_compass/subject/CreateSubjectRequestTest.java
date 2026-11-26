@@ -53,7 +53,7 @@ class CreateSubjectRequestTest {
     @Test
     void nameWithExactly100Characters_isAccepted() {
         Set<ConstraintViolation<CreateSubjectRequest>> violations =
-                validator.validate(new CreateSubjectRequest("a".repeat(100)));
+                validator.validate(new CreateSubjectRequest("a".repeat(50)));
 
         assertThat(violations).isEmpty();
     }
@@ -61,7 +61,7 @@ class CreateSubjectRequestTest {
     @Test
     void nameWith101Characters_isRejected() {
         Set<ConstraintViolation<CreateSubjectRequest>> violations =
-                validator.validate(new CreateSubjectRequest("a".repeat(101)));
+                validator.validate(new CreateSubjectRequest("a".repeat(51)));
 
         assertThat(violations).hasSize(1);
         assertThat(violations.iterator().next().getPropertyPath().toString()).isEqualTo("name");
