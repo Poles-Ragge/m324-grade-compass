@@ -1,0 +1,30 @@
+Frage:
+Frontend: Was ist der Unterschied zwischen
+dependencies und devDependencies?
+Wozu dient das File package-lock.json
+und
+was ist der Unterschied zwischen npm install
+und npm ci?
+
+Antworten:
+
+Der Unterschied zwischen Dependencies und
+devDependencies ist, dass devDependencies
+hauptsächlich während der Entwicklung
+benötigt werden. Das sind z.B Testtools.
+Dependencies sind für das Programm oder für
+deren Funktionen notwendig.
+
+---
+
+Package-lock.json speichert die genaue version
+der installierten Pakete und deren Abhängigkeiten.
+
+---
+
+Der Unterschied zwischen npm install und npm ci
+liegt darin, dass npm install Abhängigkeiten
+installiert und npm ci installiert Abhängigkeiten
+nur gemäss den Lockfile. Also verändert es auch
+package-lock.json nicht.
+Npm install verändetr aber package-lock.json.

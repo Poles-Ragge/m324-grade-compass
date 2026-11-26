@@ -1,0 +1,22 @@
+Frage:
+Was bedeuten die Scopes runtime und test?
+Weshalb ist die H2-Datenbank im Scope test
+und der PostgreSQL-Treiber im Scope runtime?
+
+Antwort:
+
+"Der Scope bestimmt,
+wann eine Abhängigkeiten gebraucht wird"
+
+Scope runtime bdeutet dass die Abhänigkeiten 
+beim testen und Ausführen gebraucht werden.
+
+Scope test bedeutet dass die Abhängigkeiten nur
+beim Testen gebraucht werden.
+
+---
+
+Die H2-Datenbank wird nur für das testen verwendet,
+wegen ... (NOCH BEENDEN)
+Der PostgreSQL-Treiber wird beim Ausführen und
+testen verwendet, jedoch nicht beim kompilieren.     
