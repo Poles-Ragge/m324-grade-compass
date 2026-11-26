@@ -1,0 +1,12 @@
+2:
+Mann muss nach dem target bei prequesit den dateinahmen schreiben.
+
+3:
+Gleicher Befehl wie normal:
+g++ main.cpp -o main.exe
+
+4:
+Es wird ersetzt bzw. Überschreiebn
+
+5:
+Wie oben beschrieben
