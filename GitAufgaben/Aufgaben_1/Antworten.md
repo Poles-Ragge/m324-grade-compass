@@ -17,5 +17,16 @@ Fragen: Du hast ein lokales Repository. Zwischenzeitig wurde auf dem remote Repo
 
 Antworten: git fetch & git pull
 
+<b> Aufgabe 1.4 </b>
+
+Fragen: Mit welcher Befehlsabfolge können Änderungen an einem lokalen Repository auf ein remote Repository übertragen werden?
+
+Antworten: 
+
+git add .
+git commit -m "message"
+git push
+
+<b> Aufgabe 1.5 </b>
 
 
