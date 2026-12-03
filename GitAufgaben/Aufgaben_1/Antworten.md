@@ -34,3 +34,17 @@ Frage: Wozu werden Branches genutzt?
 Antworten: Um zusammenarbeit zu erleichtern und damit mehrere an einem Projekt gleichzeitig arbeiten können ohne sich zu stören.
 
 
+<b> Aufgabe 1.8 </b>
+
+git branch [develop/gui]
+git checkout [develop/gui]
+git merge [main] -m "message"
+
+<b> Aufgabe 1.9 </b>
+
+git branch [develop/gui]
+git checkout [develop/gui]
+git branch [develop/messages]
+git checkout [develop/messages]
+git merge [main] -m "message"
+
