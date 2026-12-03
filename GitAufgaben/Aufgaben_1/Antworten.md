@@ -13,5 +13,9 @@ Antworten: git clone [link]
 
 <b> Aufgabe 1.3 </b>
 
-Fragen
+Fragen: Du hast ein lokales Repository. Zwischenzeitig wurde auf dem remote Repository eine Änderung vorgenommen. Mit welchem Befehl kann die Änderung im lokalen Repository übernommen werden?
+
+Antworten: git fetch & git pull
+
+
 
