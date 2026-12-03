@@ -7,4 +7,3 @@ Releases können heruntergeladen werden und programm ausgeführt.
 v1.0.0<br>
 v1.0.0-stable<br>
 2026-03-12
-
