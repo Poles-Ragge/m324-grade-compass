@@ -1,0 +1,17 @@
+<b> Aufgabe 1.1 </b>
+
+Frage: Was ist der Unterschied zwischen einem lokalen Repository und einem remote Repository?
+
+Antwort:
+Local ist auf dem eigenen Gerät, Remote ist auf einen seperaten server.
+
+<b> Aufgabe 1.2 </b>
+
+Frage: Mit welchem Befehl kann ein Repository, welches auf GitHub abgespeichert ist, auf einen lokalen Speicherpfad kopiert werden?
+
+Antworten: git clone [link]
+
+<b> Aufgabe 1.3 </b>
+
+Fragen
+
