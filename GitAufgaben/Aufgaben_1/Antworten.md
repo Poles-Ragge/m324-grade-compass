@@ -29,4 +29,6 @@ git push
 
 <b> Aufgabe 1.5 </b>
 
+Frage: Wozu werden Branches genutzt?
 
+Antworten: Um zusammenarbeit zu erleichtern und damit mehrere an einem Projekt gleichzeitig arbeiten können ohne sich zu stören.
