@@ -3,8 +3,15 @@ name: aufgabe2.1
 on: [<command<] ## Fakecomamnd
 
 jobs:
+      build: 
+            runs-on: ubuntu-latest
+            steps:
+                - run: 
 
-      
+      test:
+          runs-on: ubuntu-latest
+          steps:
+              -  run: 
 
 
 
