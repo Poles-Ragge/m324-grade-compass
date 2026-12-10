@@ -1,0 +1,15 @@
+name: aufgabe2.1
+
+on: [<command>] ## Fakecomamnd
+
+jobs:
+      build: 
+            runs-on: ubuntu-latest
+            steps:
+                - run: g++ example.cpp
+
+      test:
+          runs-on: ubuntu-latest
+          needs: [build]
+          steps:
+              -  run: ./a.out
