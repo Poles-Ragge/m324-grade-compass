@@ -1,0 +1,31 @@
+name: aufgabe_1.3
+
+on: [<command>] # Keinen Command
+
+jobs:
+    build_1:
+      runs-on: ubuntu-latest
+      steps: 
+        - run: echo "Build_1"
+
+
+      build_2:
+      runs-on: ubuntu-latest
+      steps: 
+        - run: echo "Build_2"
+
+      Test_1:
+      runs-on: ubuntu-latest
+      needs: [Build_1, Build_2]
+      steps:
+        - run: echo "Test_1"
+
+      Test_2:
+      runs-on: ubuntu-latest
+      needs: [Build_1, Build_2]
+      steps:
+        - run: echo "Test_2"
+
+
+
+
