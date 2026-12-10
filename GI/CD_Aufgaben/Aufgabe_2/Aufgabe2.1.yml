@@ -1,6 +1,6 @@
 name: aufgabe2.1
 
-on: [<command<] ## Fakecomamnd
+on: [<command>] ## Fakecomamnd
 
 jobs:
       build: 
@@ -12,20 +12,4 @@ jobs:
           runs-on: ubuntu-latest
           needs: [build]
           steps:
-              -  run: 
-
-
-
-
-
-
-
-#Ein Workflow kompilliert und testet
- #eine einfache Hello-World Applikation 
- #in C++. Im Job build soll das Programm 
- #kompilliert werden. Im darauffolgenden 
- #Job test soll das kompillierte Programm 
- #ausgeführt werden.
-#
-
-
+              -  run: ./a.out
