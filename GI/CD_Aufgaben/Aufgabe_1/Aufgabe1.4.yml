@@ -1,0 +1,21 @@
+name: Aufgabe 1.4
+
+on: [push]
+
+jobs:
+  hi_default:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Executed by ubuntu runner"
+
+  hi_alpine:
+    runs-on: ubuntu-latest
+    container: alpine
+    steps:
+      - run: echo "Executed by alpine"
+
+  hi_busybox:
+    runs-on: ubuntu-latest
+    container: busybox
+    steps:
+      - run: echo "Executed by BusyBox"
