@@ -1,4 +1,10 @@
+name: aufgabe2.1
 
+on: [<command<] ## Fakecomamnd
+
+jobs:
+
+      
 
 
 
