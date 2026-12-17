@@ -60,5 +60,21 @@ docker-frontend:
 frontend/node_modules: frontend/package-lock.json
 	cd frontend && npm ci
 
-eslint: frontend/node_modules
+.PHONY: compile checkstyle pmd spotbugs eslint linting
+
+compile:
+	mvn -B -f backend/pom.xml compile
+
+checkstyle:
+	mvn -B -f backend/pom.xml checkstyle:check
+
+pmd: compile
+	mvn -B -f backend/pom.xml pmd:check
+
+spotbugs: compile
+	mvn -B -f backend/pom.xml spotbugs:check
+
+eslint:
 	cd frontend && npm run lint
+
+linting: checkstyle pmd spotbugs eslint
