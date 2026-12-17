@@ -55,3 +55,10 @@ docker-clean:
 
 docker-frontend:
 	docker build -t frontend ./frontend
+
+
+frontend/node_modules: frontend/package-lock.json
+	cd frontend && npm ci
+
+eslint: frontend/node_modules
+	cd frontend && npm run lint
