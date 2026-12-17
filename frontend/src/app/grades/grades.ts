@@ -78,7 +78,7 @@ export class Grades implements OnInit {
 
   protected add(): void {
     // Lint-Demo: `==` statt `===` (eqeqeq).
-    if (this.selectedSubjectId == null) {
+    if (this.selectedSubjectId === null) {
       return;
     }
     // Lint-Demo: Non-Null-Assertion (@typescript-eslint/no-non-null-assertion).
