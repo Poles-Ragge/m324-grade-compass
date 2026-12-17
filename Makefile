@@ -20,7 +20,7 @@ coverage:
 	mvn -f backend/pom.xml test
 	mvn -f backend/pom.xml dependency:copy-dependencies -DoutputDirectory=target/dependency
 
-linting: coverage
+sonar: coverage
 	docker run --rm \
 		-e SONAR_HOST_URL="$(SONAR_HOST_URL)" \
 		-e SONAR_TOKEN="$(SONAR_TOKEN)" \
